@@ -6,6 +6,7 @@ Full Setup Procedure:
 >     3:EnderIO (branch 1.11-machines)
 >     4:EnderIO (branch 1.11-conduits)
 >     5:EnderIO (branch 1.11-invpanel)
+Note: Yes, you need to treat those 3 branches of EnderIO as separate projects and make separate clones of them.
 3) After cloning projects locally you will have 4 seperate folders (EnderCore and EnderIO). Go into each from a command prompt and run 'gradlew setupDecompWorkspace'. If you did decide to use eclipse run 'gradle eclipse' as well
 4) Set the gradle properties "useLocalEnderCore=true" and "useLocalEnderIOBase=true" so you can work on more than one project at a time
 5) Open up eclipse and create your workspace wherever you like
