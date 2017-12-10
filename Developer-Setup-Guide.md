@@ -14,6 +14,7 @@ Note: Yes, you need to treat those 3 branches of EnderIO as separate projects an
 5) Open up eclipse and create your workspace wherever you like
 6) For each of the 4 projects, use file>import then 'Gradle> Existing Gradle Project' and select the folder you checked out the project
 7) Wait for your Gradle Projects to sync (takes a while)
+8) In EnderIO-Base you need to create a resource filter for CoFHLib. Filter out their "/lib" and the one class that doesn't compile.
 8) Set your projects to depend on each other using Eclipse’s build path configuration (base depends on core, machines and conduits both depend on base, invpanel depends on machines and conduits). Also set them to export those dependencies.
 9) Also in the build path configuration, set the external annotations for both "JRE System Library" and "Project and External Dependencies" to "/endercore/externalannotations".
 9) Right click your Projects in Eclipse then Properties> Java Code Style> and import the formatting settings for:Cleanup Code Templates and Formatter from the root folder of the base project
@@ -21,7 +22,7 @@ Note: Yes, you need to treat those 3 branches of EnderIO as separate projects an
 11) Still in properties, import the settings for the import order
 12) The last setting you better change for the whole workspace: The warnings settings can be found as screenshots in the ‘doc’ folder. No import/export feature available in Eclipse :-(
 
-See me stumbling through this process: [YouTube](https://www.youtube.com/playlist?list=PLheN4gMpYfvh6iYi00mwQ5uOvds0nG38K) (this leaves out 2 of the projects and steps 9 to 13)
+See me stumbling through this process: [YouTube](https://www.youtube.com/playlist?list=PLheN4gMpYfvh6iYi00mwQ5uOvds0nG38K) (this leaves out 2 of the projects and steps 10 to 14)
 
 ***
 
