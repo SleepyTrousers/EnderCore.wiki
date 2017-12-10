@@ -21,7 +21,7 @@ Note: Yes, you need to treat those 3 branches of EnderIO as separate projects an
 11) Still in properties, import the settings for the import order
 12) The last setting you better change for the whole workspace: The warnings settings can be found as screenshots in the ‘doc’ folder. No import/export feature available in Eclipse :-(
 
-See me stumbling through this process: [YouTube](https://www.youtube.com/playlist?list=PLheN4gMpYfvh6iYi00mwQ5uOvds0nG38K)
+See me stumbling through this process: [YouTube](https://www.youtube.com/playlist?list=PLheN4gMpYfvh6iYi00mwQ5uOvds0nG38K) (this leaves out 2 of the projects and steps 9 to 13)
 
 ***
 
