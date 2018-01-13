@@ -6,8 +6,8 @@ Full Setup Procedure:
 >     2:EnderIO (branch master)
 
 3) Make sure that CoFHLib repository is checked out in the enderio-base module (enderio-base/lib/CoFHLib is populated). Some Git clients (like GitKraken) does this for you, if not you need to do it manually. With the command-line client it can be done with the following two commands from the CoFHLib directory:
-> git submodule init
-> git submodule update
+>     git submodule init
+>     git submodule update
 
 4) After cloning projects locally you will have 2 folders (1 EnderCore and 1 EnderIO). Go into each from a command prompt and run 'gradlew setupDecompWorkspace'.
 5) In the EnderIO directory, rename the file `user.properties.example` to `user.properties`
