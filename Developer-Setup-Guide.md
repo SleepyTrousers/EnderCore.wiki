@@ -2,7 +2,7 @@ Full Setup Procedure:
 
 1) Download and Install Eclipse Oxygen
 2) You need to check out 2 different projects from github. (Don't use eclipse git, use an external git client eg: gitkraken)
->     1:EnderCore (branch 1.11)
+>     1:EnderCore (branch 1.12)
 >     2:EnderIO (branch master)
 
 3) Make sure that CoFHLib repository is checked out in the enderio-base module (enderio-base/lib/CoFHLib is populated). Some Git clients (like GitKraken) does this for you, if not you need to do it manually. With the command-line client it can be done with the following two commands from the CoFHLib directory:
