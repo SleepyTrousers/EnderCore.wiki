@@ -6,10 +6,10 @@ Full Setup Procedure:
 >     2:EnderIO (branch master)
 
 3) Make sure to fork the above repos to your own github account so you can make PRs (Pull Requests).
-4) After cloning projects locally you will have 2 folders (1 EnderCore and 1 EnderIO). Navigate to each folder with command prompt and run 'gradlew setupDecompWorkspace'.
+4) After cloning projects locally you will have 2 folders (1 EnderCore and 1 EnderIO). Navigate to each folder with command prompt and run 'gradlew setupDecompWorkspace'. (Note: You can do this as last step from within Eclipse's task list, but you have to configure the internal gradle to allow 3GB of RAM.) (Note 2: You need to repeat this step every time one of the dependencies changes. Then right-click the Endercore and main Ender IO projects and select "Gradle>Refresh".)
 5) In the EnderIO directory, rename the file `user.properties.example` to `user.properties`
 6) Open up eclipse and create your workspace wherever you like
-7) For each of the 2 projects, use file>import then 'Gradle> Existing Gradle Project' and select the folder you checked out the project. (Note: This will create one EnderCore project and 8 EnderIO projects in Eclipse.)
+7) For each of the 2 projects, use file>import then 'Gradle> Existing Gradle Project' and select the folder you checked out the project. (Note: This will create one EnderCore project and 8+ EnderIO projects in Eclipse.)
 8) Wait for your Gradle Projects to sync (takes a while)
 9) Right click the 8 EnderIO Projects in Eclipse then goto Properties> Java Code Style> and import the formatting settings for Clean Up, Code Templates, and Formatter. Then in Organize Imports, import the .importorder file from the doc/contribute folder of the base project (you can also do this globally for the workspace)
 10) While in properties also select Java Editor> Save Actions. Set to Format Edited Lines and Organize Imports.
@@ -17,7 +17,7 @@ Full Setup Procedure:
 
 Slightly outdated: See this in action: [YouTube](https://www.youtube.com/watch?v=fu14607Rueg) (thx to JoduWei)
 
-OLD VIDEO: See me stumbling through this process: [YouTube](https://www.youtube.com/playlist?list=PLheN4gMpYfvh6iYi00mwQ5uOvds0nG38K) (this leaves out 2 of the projects and steps 10 to 14)
+Very outdatd: See me stumbling through this process: [YouTube](https://www.youtube.com/playlist?list=PLheN4gMpYfvh6iYi00mwQ5uOvds0nG38K) (this leaves out 2 of the projects and steps 10 to 14)
 
 ***
 
