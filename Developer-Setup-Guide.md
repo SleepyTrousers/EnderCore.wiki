@@ -15,6 +15,8 @@ Full Setup Procedure:
 10) While in properties also select Java Editor> Save Actions. Set to Format Edited Lines and Organize Imports.
 11) The last setting you better change for the whole workspace: The warnings settings can be found as screenshots in the ‘doc’ folder. No import/export feature available in Eclipse :-(
 
+Note: To run the game inside the development environment, you need to download the redstone flux api jar and put it into your run/mods folder manually. COFH core depends on it but we don't want it to be in the classpath.
+
 Slightly outdated: See this in action: [YouTube](https://www.youtube.com/watch?v=fu14607Rueg) (thx to JoduWei)
 
 Very outdatd: See me stumbling through this process: [YouTube](https://www.youtube.com/playlist?list=PLheN4gMpYfvh6iYi00mwQ5uOvds0nG38K) (this leaves out 2 of the projects and steps 10 to 14)
