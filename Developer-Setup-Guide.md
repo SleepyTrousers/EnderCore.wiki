@@ -7,6 +7,7 @@ Full Setup Procedure:
 
 3) Make sure to fork the above repos to your own github account so you can make PRs (Pull Requests).
 4) After cloning projects locally you will have 2 folders (1 EnderCore and 1 EnderIO). Navigate to each folder with command prompt and run 'gradlew setupDecompWorkspace'. (Note: You can do this as last step from within Eclipse's task list, but you have to configure the internal gradle to allow 3GB of RAM.) (Note 2: You need to repeat this step every time one of the dependencies changes. Then right-click the Endercore and main Ender IO projects and select "Gradle>Refresh".)
+5) Navigate to the Ender IO folder (see previous step) and run 'gradlew ap:build eclipseFactorypath'. (Note: You can do this as last step from within Eclipse's task list.) (Note 2: You need to repeat this step every time the annotation processor (that's the sub-project "ap") changes. Then right-click the main Ender IO projects and select "Gradle>Refresh".)
 5) In the EnderIO directory, rename the file `user.properties.example` to `user.properties`
 6) Open up eclipse and create your workspace wherever you like
 7) For each of the 2 projects, use file>import then 'Gradle> Existing Gradle Project' and select the folder you checked out the project. (Note: This will create one EnderCore project and 8+ EnderIO projects in Eclipse.)
@@ -15,11 +16,13 @@ Full Setup Procedure:
 10) While in properties also select Java Editor> Save Actions. Set to Format Edited Lines and Organize Imports.
 11) The last setting you better change for the whole workspace: The warnings settings can be found as screenshots in the ‘doc’ folder. No import/export feature available in Eclipse :-(
 
+If your eclipse doesn't run the code generation (annotation processor): Open each sub-project's properties and navigate to Java Compiler>Annotation processor. Disable "Enable annotation processing", click "Apply", say that you don't want to rebuild. Then enable the checkbox and allow it to rebuild. This should only be needed once, after that a Gradle>Refresh will let Eclipse see any changed values. It just won't see changes to that one checkbox...
+
 Note: To run the game inside the development environment, you need to download the redstone flux api jar and put it into your run/mods folder manually. COFH core depends on it but we don't want it to be in the classpath.
 
 Slightly outdated: See this in action: [YouTube](https://www.youtube.com/watch?v=fu14607Rueg) (thx to JoduWei)
 
-Very outdatd: See me stumbling through this process: [YouTube](https://www.youtube.com/playlist?list=PLheN4gMpYfvh6iYi00mwQ5uOvds0nG38K) (this leaves out 2 of the projects and steps 10 to 14)
+Very outdated: See me stumbling through this process: [YouTube](https://www.youtube.com/playlist?list=PLheN4gMpYfvh6iYi00mwQ5uOvds0nG38K) (this leaves out 2 of the projects and steps 10 to 14)
 
 ***
 
