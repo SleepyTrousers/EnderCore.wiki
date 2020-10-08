@@ -16,7 +16,7 @@ Full Setup Procedure:
 10) While in properties also select Java Editor> Save Actions. Set to Format Edited Lines and Organize Imports.
 11) The last setting you better change for the whole workspace: The warnings settings can be found as screenshots in the ‘doc’ folder. No import/export feature available in Eclipse :-(
 
-If your eclipse doesn't run the code generation (annotation processor): Open each sub-project's properties and navigate to Java Compiler>Annotation processor. Disable "Enable annotation processing", click "Apply", say that you don't want to rebuild. Then enable the checkbox and allow it to rebuild. This should only be needed once, after that a Gradle>Refresh will let Eclipse see any changed values. It just won't see changes to that one checkbox...
+If your eclipse doesn't run the code generation (annotation processor): Open each sub-project's properties and navigate to Java Compiler>Annotation processor. Disable "Enable annotation processing", click "Apply", say that you don't want to rebuild. Then enable the checkbox and allow it to rebuild. This should only be needed once, after that a Gradle>Refresh will let Eclipse see any changed values. It just won't see changes to that one checkbox. Note that Eclipse's Package Explorer hides ".* Resources" by default---that's where the generated sources go. To see the, click "⠇" then Filters and toggle the very first element in the list.
 
 Note: To run the game inside the development environment, you need to download the redstone flux api jar and put it into your run/mods folder manually. COFH core depends on it but we don't want it to be in the classpath.
 
