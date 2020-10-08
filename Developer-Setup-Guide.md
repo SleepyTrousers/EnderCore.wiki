@@ -7,7 +7,7 @@ Full Setup Procedure:
 
 3) Make sure to fork the above repos to your own github account so you can make PRs (Pull Requests).
 4) After cloning projects locally you will have 2 folders (1 EnderCore and 1 EnderIO). Navigate to each folder with command prompt and run 'gradlew setupDecompWorkspace'. (Note: You can do this as last step from within Eclipse's task list, but you have to configure the internal gradle to allow 3GB of RAM.) (Note 2: You need to repeat this step every time one of the dependencies changes. Then right-click the Endercore and main Ender IO projects and select "Gradle>Refresh".)
-5) Navigate to the Ender IO folder (see previous step) and run 'gradlew ap:build eclipseFactorypath'. (Note: You can do this as last step from within Eclipse's task list.) (Note 2: You need to repeat this step every time the annotation processor (that's the sub-project "ap") changes. Then right-click the main Ender IO projects and select "Gradle>Refresh".)
+5) Navigate to the Ender IO folder (see previous step) and run 'gradlew ap:build cleanEclipseFactorypath eclipseFactorypath'. (Note: You can do this as last step from within Eclipse's task list.) (Note 2: You need to repeat this step every time the annotation processor (that's the sub-project "ap") changes. Then right-click the main Ender IO projects and select "Gradle>Refresh".)
 5) In the EnderIO directory, rename the file `user.properties.example` to `user.properties`
 6) Open up eclipse and create your workspace wherever you like
 7) For each of the 2 projects, use file>import then 'Gradle> Existing Gradle Project' and select the folder you checked out the project. (Note: This will create one EnderCore project and 8+ EnderIO projects in Eclipse.)
